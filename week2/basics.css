@@ -1,0 +1,15 @@
+/* box model */
+#box{
+    width:200px;
+    padding: 20px;
+    border:10px solid;
+    cursor: pointer;
+}
+#box:hover{
+    outline: 10px dotted green;
+}
+
+::selection {
+  background-color: black;
+  color: white;
+}
